@@ -1,0 +1,1 @@
+Mega Lampião Blaze - site estático em Português. Abra index.html no navegador. Senha demo: AcessoRestrito123
